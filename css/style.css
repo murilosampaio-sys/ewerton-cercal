@@ -4,7 +4,7 @@
     background-color: #9e9a9a;
 }
 
-s body {
+body {
     font-family: sans-serif;
 }
 
@@ -33,37 +33,4 @@ menu-navegacao {
     display: flex;
     align-items: center;
     gap: 2rem;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-.header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1rem 2rem;
-    background-color: rgba(255, 255, 255, 0.85);
-    backdrop-filter: blur(10px);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-    font-family: system-ui, sans-serif;
-}
-
-.logo {
-    font-size: 1.35rem;
-    font-weight: 700;
-    color: #111827;
-    text-decoration: none;
-}
-
-.nav-list {
-    display: flex;
-    list-style: none;
-    gap: 1.5rem;
 }
