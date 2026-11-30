@@ -1,7 +1,5 @@
 * {
     box-sizing: border-box;
-    text-align: center;
-    background-color: #9e9a9a;
 }
 
 body {
@@ -33,4 +31,41 @@ menu-navegacao {
     display: flex;
     align-items: center;
     gap: 2rem;
+}
+.menu-navegacao {
+    background-color: #333;
+    padding: 10px;
+    display: flex;
+    justify-content: center; /* Centraliza os links no menu */
+    flex-wrap: wrap;         /* Faz os links quebrarem linha em telas menores */
+    gap: 2rem;
+}
+
+.menu-navegacao a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-navegacao a:hover {
+    color: #4da6ff; 
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4; 
+    color: #222;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto; /* Centraliza o bloco principal na tela */
+    padding: 0 20px;
+}
+
+section {
+    background-color: #fff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
 }
