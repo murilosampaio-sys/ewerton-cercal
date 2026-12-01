@@ -68,7 +68,7 @@ body {
 main {
     max-width: 900px;
     margin: 20px auto; 
-    padding: 0 20px;
+    padding: 20px;
 }
 
 section {
@@ -92,4 +92,56 @@ section {
     border-radius: 12px; 
     margin-bottom: 12px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+button {
+    padding: 10px 18px;
+    background-color: #1f2937;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer; /*ajuda a indicar que o botão é interativo */
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: 10px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+/*hover faz acontercer o efeito ao passar o mouse por cima */
+button:hover {
+    background-color: #374151;
+}
+/* Ativa o estilo apenas durante a fração de segundo em que o botão está sendo pressionado */
+button:active {
+    transform: scale(0.98);
+}
+
+#frase-exibida {
+    margin-top: 15px;
+    font-weight: bold;
+    font-style: italic;
+    color: #1f2937;
+    background-color: #f3f4f6;
+    padding: 12px 16px;
+    border-left: 4px solid #1f2937;
+    border-radius: 4px;
+}
+
+/* Esconde a caixa da frase enquanto nenhum botão for clicado */
+#frase-exibida:empty {
+    display: none;
+}
+
+#mensagem-resultado {
+    margin-top: 12px;
+    font-weight: bold; /*deixa em negrito*/
+}
+
+.contato-acoes {
+    margin-top: 10px;
+}
+
+#aviso-copiado {
+    margin-left: 10px;
+    font-weight: bold;
+    color: #16a34a;
 }
